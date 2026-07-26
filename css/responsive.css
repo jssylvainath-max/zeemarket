@@ -1,0 +1,235 @@
+/* ==========================================
+   ZEEMARKET V1.0.0 - Responsive Styles
+   ========================================== */
+
+@media (max-width: 1200px) {
+    .right-sidebar {
+        display: none;
+    }
+    .main-content {
+        max-width: calc(100% - var(--sidebar-width));
+    }
+    .admin-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    .left-sidebar {
+        transform: translateX(-100%);
+    }
+    .left-sidebar.open {
+        transform: translateX(0);
+        box-shadow: var(--shadow-xl);
+    }
+    .nav-toggle {
+        display: flex;
+    }
+    .main-content {
+        margin-left: 0;
+        max-width: 100%;
+    }
+    .product-detail-grid {
+        grid-template-columns: 1fr;
+    }
+    .nego-container {
+        grid-template-columns: 1fr;
+    }
+    .delivery-container {
+        grid-template-columns: 1fr;
+    }
+    .delivery-map {
+        height: 300px;
+    }
+    .ai-container {
+        grid-template-columns: 1fr;
+    }
+    .ai-config-panel {
+        display: none;
+    }
+    .admin-container {
+        grid-template-columns: 1fr;
+    }
+    .admin-sidebar {
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+    .admin-sidebar h3 {
+        display: none;
+    }
+    .admin-menu-link {
+        white-space: nowrap;
+    }
+    .subscriptions-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+    .messenger-container {
+        grid-template-columns: 1fr;
+    }
+    .messenger-sidebar {
+        display: none;
+    }
+    .messenger-sidebar.show {
+        display: flex;
+        position: absolute;
+        z-index: 10;
+        width: 100%;
+        height: 100%;
+        background: var(--bg-secondary);
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --nav-height: 52px;
+    }
+    .nav-center {
+        display: none;
+    }
+    .nav-search {
+        max-width: 200px;
+    }
+    .nav-profile span {
+        display: none;
+    }
+    .auth-wrapper {
+        flex-direction: column;
+    }
+    .auth-left {
+        padding: 32px 24px;
+        min-height: auto;
+    }
+    .auth-features {
+        grid-template-columns: 1fr;
+    }
+    .auth-right {
+        width: 100%;
+        padding: 32px 24px;
+    }
+    .brand-logo {
+        font-size: 32px;
+    }
+    .stories-section {
+        gap: 8px;
+    }
+    .story-card {
+        min-width: 100px;
+        height: 160px;
+    }
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    }
+    .product-card-image {
+        height: 150px;
+    }
+    .product-detail-grid {
+        gap: 16px;
+    }
+    .gallery-main {
+        height: 280px;
+    }
+    .product-main-price {
+        font-size: 24px;
+    }
+    .post-actions-bar {
+        flex-wrap: wrap;
+    }
+    .post-action {
+        font-size: 12px;
+    }
+    .credit-card {
+        height: 200px;
+        padding: 24px;
+    }
+    .card-number {
+        font-size: 18px;
+    }
+    .card-balance-amount {
+        font-size: 20px;
+    }
+    .recharge-amounts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .profile-cover {
+        height: 200px;
+    }
+    .profile-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 0 16px;
+    }
+    .profile-avatar-wrapper img {
+        width: 100px;
+        height: 100px;
+    }
+    .nego-container {
+        height: auto;
+        min-height: calc(100vh - var(--nav-height) - 48px);
+    }
+    .phone-device {
+        max-width: 100%;
+        border-radius: 0;
+        padding: 0;
+    }
+    .phone-notch {
+        display: none;
+    }
+    .phone-screen {
+        border-radius: 0;
+    }
+    .toast-container {
+        left: 16px;
+        right: 16px;
+        bottom: 16px;
+    }
+    .toast {
+        min-width: auto;
+        width: 100%;
+    }
+    .modal-content {
+        margin: 8px;
+        max-height: 90vh;
+    }
+    .delivery-persons-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-content {
+        padding: 12px;
+    }
+    .nav-search {
+        display: none;
+    }
+    .create-post-actions {
+        flex-direction: column;
+    }
+    .product-actions-section {
+        flex-direction: column;
+    }
+    .share-buttons {
+        flex-wrap: wrap;
+    }
+    .gallery-main {
+        height: 240px;
+    }
+    .product-price-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .pin-inputs {
+        gap: 8px;
+    }
+    .pin-input {
+        width: 44px;
+        height: 54px;
+    }
+    .admin-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,65 @@
+/* ==========================================
+   ZEEMARKET V1.0.0 - Theme System
+   ========================================== */
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --bg-primary: #18191A;
+    --bg-secondary: #242526;
+    --bg-tertiary: #3A3B3C;
+    --text-primary: #E4E6EB;
+    --text-secondary: #B0B3B8;
+    --text-tertiary: #8A8D91;
+    --border-color: #3E4042;
+    --hover-bg: #3A3B3C;
+    --card-bg: #242526;
+    --input-bg: #3A3B3C;
+    --nav-bg: #242526;
+    --sidebar-bg: #242526;
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.3);
+    --shadow-lg: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+[data-theme="dark"] .auth-left {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+[data-theme="dark"] .loading-screen {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+[data-theme="dark"] .ad-card {
+    background: var(--bg-tertiary);
+}
+
+[data-theme="dark"] .story-card {
+    background: var(--bg-tertiary);
+}
+
+[data-theme="dark"] .notification-item:hover {
+    background: var(--bg-tertiary);
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] select,
+[data-theme="dark"] textarea {
+    color-scheme: dark;
+}
+
+[data-theme="dark"] .modal-content {
+    background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .dropdown-menu {
+    background: var(--bg-secondary);
+    border-color: var(--border-color);
+}
+
+[data-theme="dark"] .phone-device {
+    background: #1a1a1a;
+}
+
+[data-theme="dark"] .phone-screen {
+    background: #000;
+}
